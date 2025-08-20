@@ -11,4 +11,4 @@ This is how you get your current working directory in Linux
 ```
 
 # References
-This is the (link) [https://github.com/Stroempell/information-security-h0#] to this project!
+This is the [link](https://github.com/Stroempell/information-security-h0#) to this project!
